@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1640" viewBox="0 0 1420 1640">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="black"/></marker></defs>
+<rect width="1420" height="1640" fill="white"/>
+<text x="40" y="32" font-family="Arial,sans-serif" font-size="24" text-anchor="start" font-weight="bold">UML sequence diagram · digital reference</text>
+<rect x="42" y="60" width="176" height="44" rx="4" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="130.0" y="88.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">:Guest</text>
+<line x1="130" y1="104" x2="130" y2="1570" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<rect x="332" y="60" width="176" height="44" rx="4" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="420.0" y="88.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">:App</text>
+<line x1="420" y1="104" x2="420" y2="1570" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<rect x="622" y="60" width="176" height="44" rx="4" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="710.0" y="88.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">:BookingService</text>
+<line x1="710" y1="104" x2="710" y2="1570" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<rect x="912" y="60" width="176" height="44" rx="4" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1000.0" y="88.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">:Table</text>
+<line x1="1000" y1="104" x2="1000" y2="1570" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<rect x="1202" y="60" width="176" height="44" rx="4" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1290.0" y="88.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">:Kitchen</text>
+<line x1="1290" y1="104" x2="1290" y2="1570" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<line x1="130" y1="145" x2="420" y2="145" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="411.33974596215563" y1="150.0" x2="420" y2="145" stroke="black" stroke-width="1.3"/>
+<line x1="411.33974596215563" y1="140.0" x2="420" y2="145" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="137.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">chooseSlot(date, time, guests)</text>
+<line x1="420" y1="195" x2="710" y2="195" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="701.3397459621556" y1="200.0" x2="710" y2="195" stroke="black" stroke-width="1.3"/>
+<line x1="701.3397459621556" y1="190.0" x2="710" y2="195" stroke="black" stroke-width="1.3"/>
+<text x="565.0" y="187.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">findFreeTable(date, time, guests)</text>
+<rect x="645" y="210" width="450" height="95" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="655" y="231" font-family="Arial,sans-serif" font-size="14" text-anchor="start" font-weight="bold">loop [suitable tables until free]</text>
+<line x1="710" y1="258" x2="1000" y2="258" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="991.3397459621556" y1="263.0" x2="1000" y2="258" stroke="black" stroke-width="1.3"/>
+<line x1="991.3397459621556" y1="253.0" x2="1000" y2="258" stroke="black" stroke-width="1.3"/>
+<text x="855.0" y="250.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">isFree(date, time)</text>
+<line x1="1000" y1="295" x2="710" y2="295" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="718.6602540378444" y1="290.0" x2="710" y2="295" stroke="black" stroke-width="1.3"/>
+<line x1="718.6602540378444" y1="300.0" x2="710" y2="295" stroke="black" stroke-width="1.3"/>
+<text x="855.0" y="287.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">free: bool</text>
+<rect x="35" y="308" width="1350" height="225" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="47" y="332" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="bold">alt [table found]</text>
+<line x1="710" y1="365" x2="420" y2="365" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="428.66025403784437" y1="360.0" x2="420" y2="365" stroke="black" stroke-width="1.3"/>
+<line x1="428.66025403784437" y1="370.0" x2="420" y2="365" stroke="black" stroke-width="1.3"/>
+<text x="565.0" y="357.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">table: Table</text>
+<line x1="420" y1="403" x2="130" y2="403" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="138.6602540378444" y1="398.0" x2="130" y2="403" stroke="black" stroke-width="1.3"/>
+<line x1="138.6602540378444" y1="408.0" x2="130" y2="403" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="395.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">showAvailable(time, table)</text>
+<line x1="35" y1="425" x2="1385" y2="425" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<text x="47" y="447" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="normal">[no free table]</text>
+<line x1="710" y1="478" x2="420" y2="478" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="428.66025403784437" y1="473.0" x2="420" y2="478" stroke="black" stroke-width="1.3"/>
+<line x1="428.66025403784437" y1="483.0" x2="420" y2="478" stroke="black" stroke-width="1.3"/>
+<text x="565.0" y="470.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">null + alternativeTimes</text>
+<line x1="420" y1="515" x2="130" y2="515" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="138.6602540378444" y1="510.0" x2="130" y2="515" stroke="black" stroke-width="1.3"/>
+<line x1="138.6602540378444" y1="520.0" x2="130" y2="515" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="507.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">suggestAnotherTime(times)</text>
+<text x="45" y="566" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="normal">Continue only after a free slot is chosen; otherwise choose another time and repeat.</text>
+<rect x="35" y="590" width="1350" height="176" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="47" y="614" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="bold">loop [for each dish]</text>
+<line x1="130" y1="650" x2="420" y2="650" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="411.33974596215563" y1="655.0" x2="420" y2="650" stroke="black" stroke-width="1.3"/>
+<line x1="411.33974596215563" y1="645.0" x2="420" y2="650" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="642.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">addDish(menuItem, quantity)</text>
+<line x1="420" y1="682" x2="495" y2="682" stroke="black" stroke-width="1.3"/>
+<line x1="495" y1="682" x2="495" y2="707" stroke="black" stroke-width="1.3"/>
+<line x1="495" y1="707" x2="420" y2="707" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="428.66025403784437" y1="702.0" x2="420" y2="707" stroke="black" stroke-width="1.3"/>
+<line x1="428.66025403784437" y1="712.0" x2="420" y2="707" stroke="black" stroke-width="1.3"/>
+<text x="505" y="699" font-family="Arial,sans-serif" font-size="14" text-anchor="start" font-weight="normal">update draft items</text>
+<line x1="420" y1="745" x2="130" y2="745" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="138.6602540378444" y1="740.0" x2="130" y2="745" stroke="black" stroke-width="1.3"/>
+<line x1="138.6602540378444" y1="750.0" x2="130" y2="745" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="737.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">items + totalUZS</text>
+<line x1="130" y1="811" x2="420" y2="811" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="411.33974596215563" y1="816.0" x2="420" y2="811" stroke="black" stroke-width="1.3"/>
+<line x1="411.33974596215563" y1="806.0" x2="420" y2="811" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="803.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">confirmBooking(name, phone)</text>
+<line x1="420" y1="861" x2="710" y2="861" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="701.3397459621556" y1="866.0" x2="710" y2="861" stroke="black" stroke-width="1.3"/>
+<line x1="701.3397459621556" y1="856.0" x2="710" y2="861" stroke="black" stroke-width="1.3"/>
+<text x="565.0" y="853.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">createBooking(input, items)</text>
+<line x1="710" y1="909" x2="1000" y2="909" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="991.3397459621556" y1="914.0" x2="1000" y2="909" stroke="black" stroke-width="1.3"/>
+<line x1="991.3397459621556" y1="904.0" x2="1000" y2="909" stroke="black" stroke-width="1.3"/>
+<text x="855.0" y="901.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">isFree(date, time)</text>
+<line x1="1000" y1="950" x2="710" y2="950" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="718.6602540378444" y1="945.0" x2="710" y2="950" stroke="black" stroke-width="1.3"/>
+<line x1="718.6602540378444" y1="955.0" x2="710" y2="950" stroke="black" stroke-width="1.3"/>
+<text x="855.0" y="942.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">free: bool</text>
+<rect x="35" y="977" width="1350" height="570" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="47" y="1001" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="bold">alt [still free and inputs valid]</text>
+<line x1="710" y1="1032" x2="785" y2="1032" stroke="black" stroke-width="1.3"/>
+<line x1="785" y1="1032" x2="785" y2="1057" stroke="black" stroke-width="1.3"/>
+<line x1="785" y1="1057" x2="710" y2="1057" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="718.6602540378444" y1="1052.0" x2="710" y2="1057" stroke="black" stroke-width="1.3"/>
+<line x1="718.6602540378444" y1="1062.0" x2="710" y2="1057" stroke="black" stroke-width="1.3"/>
+<text x="795" y="1049" font-family="Arial,sans-serif" font-size="14" text-anchor="start" font-weight="normal">new Booking(requested)</text>
+<line x1="710" y1="1090" x2="785" y2="1090" stroke="black" stroke-width="1.3"/>
+<line x1="785" y1="1090" x2="785" y2="1115" stroke="black" stroke-width="1.3"/>
+<line x1="785" y1="1115" x2="710" y2="1115" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="718.6602540378444" y1="1110.0" x2="710" y2="1115" stroke="black" stroke-width="1.3"/>
+<line x1="718.6602540378444" y1="1120.0" x2="710" y2="1115" stroke="black" stroke-width="1.3"/>
+<text x="795" y="1107" font-family="Arial,sans-serif" font-size="14" text-anchor="start" font-weight="normal">new PreOrder(booking, items)</text>
+<line x1="710" y1="1148" x2="785" y2="1148" stroke="black" stroke-width="1.3"/>
+<line x1="785" y1="1148" x2="785" y2="1173" stroke="black" stroke-width="1.3"/>
+<line x1="785" y1="1173" x2="710" y2="1173" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="718.6602540378444" y1="1168.0" x2="710" y2="1173" stroke="black" stroke-width="1.3"/>
+<line x1="718.6602540378444" y1="1178.0" x2="710" y2="1173" stroke="black" stroke-width="1.3"/>
+<text x="795" y="1165" font-family="Arial,sans-serif" font-size="14" text-anchor="start" font-weight="normal">booking.confirm()</text>
+<line x1="710" y1="1208" x2="1290" y2="1208" stroke="black" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="1281.3397459621556" y1="1213.0" x2="1290" y2="1208" stroke="black" stroke-width="1.3"/>
+<line x1="1281.3397459621556" y1="1203.0" x2="1290" y2="1208" stroke="black" stroke-width="1.3"/>
+<text x="1000.0" y="1200.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">submitPreOrder(preOrder)</text>
+<line x1="1290" y1="1255" x2="710" y2="1255" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="718.6602540378444" y1="1250.0" x2="710" y2="1255" stroke="black" stroke-width="1.3"/>
+<line x1="718.6602540378444" y1="1260.0" x2="710" y2="1255" stroke="black" stroke-width="1.3"/>
+<text x="1000.0" y="1247.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">acknowledged</text>
+<line x1="710" y1="1304" x2="420" y2="1304" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="428.66025403784437" y1="1299.0" x2="420" y2="1304" stroke="black" stroke-width="1.3"/>
+<line x1="428.66025403784437" y1="1309.0" x2="420" y2="1304" stroke="black" stroke-width="1.3"/>
+<text x="565.0" y="1296.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">confirmationNumber + booking</text>
+<line x1="420" y1="1353" x2="130" y2="1353" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="138.6602540378444" y1="1348.0" x2="130" y2="1353" stroke="black" stroke-width="1.3"/>
+<line x1="138.6602540378444" y1="1358.0" x2="130" y2="1353" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="1345.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">showConfirmation(number)</text>
+<line x1="35" y1="1390" x2="1385" y2="1390" stroke="black" stroke-width="1.3" stroke-dasharray="6,5"/>
+<text x="47" y="1415" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="normal">[table became busy / invalid input]</text>
+<line x1="710" y1="1460" x2="420" y2="1460" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="428.66025403784437" y1="1455.0" x2="420" y2="1460" stroke="black" stroke-width="1.3"/>
+<line x1="428.66025403784437" y1="1465.0" x2="420" y2="1460" stroke="black" stroke-width="1.3"/>
+<text x="565.0" y="1452.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">validationError</text>
+<line x1="420" y1="1513" x2="130" y2="1513" stroke="black" stroke-width="1.3" marker-end="url(#arrow)" stroke-dasharray="6,5"/>
+<line x1="138.6602540378444" y1="1508.0" x2="130" y2="1513" stroke="black" stroke-width="1.3"/>
+<line x1="138.6602540378444" y1="1518.0" x2="130" y2="1513" stroke="black" stroke-width="1.3"/>
+<text x="275.0" y="1505.0" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" font-weight="normal">showErrorAndKeepDraft()</text>
+<text x="40" y="1608" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">MVP: table availability and kitchen notification are simulated locally; no real booking is sent.</text>
+</svg>

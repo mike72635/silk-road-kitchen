@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="860" viewBox="0 0 420 860">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="black"/></marker></defs>
+<rect width="420" height="860" fill="white"/>
+<rect x="12" y="12" width="396" height="836" rx="20" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="32" y="51" font-family="Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal">Digital wireframe reference</text>
+<text x="32" y="92" font-family="Arial,sans-serif" font-size="24" text-anchor="start" font-weight="bold">Silk Road Kitchen</text>
+<line x1="12" y1="786" x2="408" y2="786" stroke="black" stroke-width="1.3"/>
+<text x="78" y="822" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">Home</text>
+<text x="204" y="822" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">Menu</text>
+<text x="335" y="822" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">My bookings</text>
+<rect x="32" y="123" width="356" height="210" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<line x1="32" y1="123" x2="388" y2="333" stroke="black" stroke-width="1.3"/>
+<line x1="388" y1="123" x2="32" y2="333" stroke="black" stroke-width="1.3"/>
+<text x="32" y="373" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Open daily 11:00–23:00</text>
+<text x="32" y="412" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Book ahead. Arrive to ready food.</text>
+<rect x="32" y="480" width="356" height="56" rx="12" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="210.0" y="514.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">Book a table</text>
+<rect x="32" y="552" width="356" height="56" rx="12" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="210.0" y="586.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">View menu</text>
+<text x="32" y="660" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="normal">Pre-order at least 2 hours ahead.</text>
+<text x="32" y="700" font-family="Arial,sans-serif" font-size="15" text-anchor="start" font-weight="normal">Practice bookings last this session.</text>
+</svg>

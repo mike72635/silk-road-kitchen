@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="860" viewBox="0 0 420 860">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="black"/></marker></defs>
+<rect width="420" height="860" fill="white"/>
+<rect x="12" y="12" width="396" height="836" rx="20" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="32" y="51" font-family="Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal">Digital wireframe reference</text>
+<text x="32" y="92" font-family="Arial,sans-serif" font-size="24" text-anchor="start" font-weight="bold">Menu</text>
+<line x1="12" y1="786" x2="408" y2="786" stroke="black" stroke-width="1.3"/>
+<text x="78" y="822" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">Home</text>
+<text x="204" y="822" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">Menu</text>
+<text x="335" y="822" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal">My bookings</text>
+<text x="32" y="133" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Mains / Salads</text>
+<rect x="32" y="155" width="356" height="107" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="42" y="167" width="82" height="82" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<line x1="42" y1="167" x2="124" y2="249" stroke="black" stroke-width="1.3"/>
+<line x1="124" y1="167" x2="42" y2="249" stroke="black" stroke-width="1.3"/>
+<text x="140" y="194" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Tashkent plov</text>
+<text x="140" y="227" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">55,000 UZS</text>
+<rect x="32" y="274" width="356" height="107" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="42" y="286" width="82" height="82" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<line x1="42" y1="286" x2="124" y2="368" stroke="black" stroke-width="1.3"/>
+<line x1="124" y1="286" x2="42" y2="368" stroke="black" stroke-width="1.3"/>
+<text x="140" y="313" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Manti</text>
+<text x="140" y="346" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">45,000 UZS</text>
+<rect x="32" y="393" width="356" height="107" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="42" y="405" width="82" height="82" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<line x1="42" y1="405" x2="124" y2="487" stroke="black" stroke-width="1.3"/>
+<line x1="124" y1="405" x2="42" y2="487" stroke="black" stroke-width="1.3"/>
+<text x="140" y="432" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Lagman</text>
+<text x="140" y="465" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">48,000 UZS</text>
+<rect x="32" y="512" width="356" height="107" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<rect x="42" y="524" width="82" height="82" rx="0" fill="white" stroke="black" stroke-width="1.5"/>
+<line x1="42" y1="524" x2="124" y2="606" stroke="black" stroke-width="1.3"/>
+<line x1="124" y1="524" x2="42" y2="606" stroke="black" stroke-width="1.3"/>
+<text x="140" y="551" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="normal">Achichuk salad</text>
+<text x="140" y="584" font-family="Arial,sans-serif" font-size="17" text-anchor="start" font-weight="normal">18,000 UZS</text>
+<rect x="32" y="680" width="356" height="56" rx="12" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="210.0" y="714.0" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal">Book a table</text>
+</svg>
